@@ -1,7 +1,7 @@
 foothold-bundle 1
-serial 75
-issued 2027-01-01T03:01:12Z
-issued-epoch 1798772472
+serial 76
+issued 2027-01-02T03:01:12Z
+issued-epoch 1798858872
 agent-sha256 62488f4e227fe43eb1ae7f190e3f0b2f447819e132b049bfe87d493e3097fc11
 ---
 key codespace1 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOiMqe/dwuHK32Qitm8/aCH8wAijMlewcllOuaG/K4dS pi@codespace1
